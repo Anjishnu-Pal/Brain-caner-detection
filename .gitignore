@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (large binary files — store separately)
+Brain_Cancer_testtrainsplit1/
+
+# Saved model weights
+*.pth
+*.pt
+
+# Output plots (optional: remove if you want to track outputs)
+outputs/*.png
+outputs/*.jpg
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
